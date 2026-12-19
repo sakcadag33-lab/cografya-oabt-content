@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "fiz-007",
+      "subject": "Fiziki Coğrafya",
+      "topic": "Karstik Şekiller",
+      "q": "Karstik arazilerde çözünme sonucu oluşan küçük oluklara ne ad verilir?",
+      "a": "Lapya.",
+      "explanation": "Karbonatlı kayaçların yüzeyinde yağmur ve yüzey sularının çözündürmesiyle küçük oluk ve kanalcıklar oluşur. Daha büyük çözünme şekilleri dolin, uvala ve polye olarak gelişebilir.",
+      "exam": "Lapya yüzeyde; dolin, uvala ve polye kapalı karstik çukurlardır.",
+      "visual": "river",
+      "visualCaption": "Kireçtaşında çözünme: küçük oluklar"
+    },
+    {
+      "id": "fiz-008",
+      "subject": "Fiziki Coğrafya",
+      "topic": "Buzul Şekilleri",
+      "q": "Buzulların aşındırmasıyla oluşan, enine kesiti U biçimli vadilere ne denir?",
+      "a": "Tekne (U) vadi.",
+      "explanation": "Buzul kütlesi vadi tabanını ve yamaçlarını birlikte aşındırarak geniş tabanlı, dik yamaçlı bir vadi oluşturur.",
+      "exam": "Akarsu vadileri çoğunlukla V profilli; buzul vadileri U profillidir.",
+      "visual": "river",
+      "visualCaption": "Buzul aşındırması → U profilli vadi"
+    },
+    {
+      "id": "fiz-009",
+      "subject": "Fiziki Coğrafya",
+      "topic": "Topraklar",
+      "q": "Laterit topraklar hangi iklim koşullarında yaygın olarak görülür?",
+      "a": "Sıcak ve nemli ekvatoral iklim koşullarında.",
+      "explanation": "Yüksek sıcaklık ve bol yağış, kimyasal ayrışmayı ve yıkanmayı hızlandırır. Demir ve alüminyum oksitler toprağa kırmızımsı renk verebilir.",
+      "exam": "Laterit: sıcak-nemli; podzol: soğuk-nemli orman kuşağı ile ilişkilidir.",
+      "visual": "climate",
+      "visualCaption": "Yüksek sıcaklık + bol yağış → güçlü kimyasal ayrışma"
+    },
+    {
+      "id": "fiz-010",
+      "subject": "Fiziki Coğrafya",
+      "topic": "Rüzgâr Şekilleri",
+      "q": "Rüzgârın taşıdığı kumları biriktirmesiyle oluşan hilal biçimli kumullara ne ad verilir?",
+      "a": "Barkan.",
+      "explanation": "Barkanlar genellikle bitki örtüsünün seyrek, kum arzının ve rüzgârın yeterli olduğu kurak alanlarda gelişir. Boynuzları hâkim rüzgâr yönünü gösterir.",
+      "exam": "Barkanın boynuzları rüzgâr yönünde uzanır; şekli ve oluşumunu birlikte hatırla.",
+      "visual": "climate",
+      "visualCaption": "Kurak alanlarda rüzgâr biriktirmesi"
+    },
+    {
+      "id": "bes-007",
+      "subject": "Beşerî ve Ekonomik Coğrafya",
+      "topic": "Nüfus",
+      "q": "Nüfus yoğunluğu, toplam nüfusun hangi büyüklüğe bölünmesiyle hesaplanır?",
+      "a": "Yüz ölçümüne.",
+      "explanation": "Aritmetik nüfus yoğunluğu toplam nüfusun yüz ölçümüne bölünmesiyle bulunur ve kişi/km² olarak ifade edilir.",
+      "exam": "Aritmetik yoğunlukta yüz ölçümü; tarımsal yoğunlukta tarım alanı; fizyolojik yoğunlukta ekilebilir alan dikkate alınır.",
+      "visual": "population",
+      "visualCaption": "Aritmetik yoğunluk = toplam nüfus / yüz ölçümü"
+    },
+    {
+      "id": "bes-008",
+      "subject": "Beşerî ve Ekonomik Coğrafya",
+      "topic": "Göç",
+      "q": "Bir ülkede kırsal alanlardan kentlere yönelen göç, kentlerde hangi iki temel sorunu artırabilir?",
+      "a": "Konut ihtiyacını ve altyapı üzerindeki baskıyı.",
+      "explanation": "Hızlı ve plansız kentleşme; gecekondulaşma, trafik, altyapı yetersizliği ve hizmetlere erişim sorunlarını büyütebilir.",
+      "exam": "Göçün sonuçlarını kaynak alan ve hedef alan açısından ayrı ayrı değerlendir.",
+      "visual": "population",
+      "visualCaption": "Hızlı kentleşme → konut ve altyapı baskısı"
+    },
+    {
+      "id": "bes-009",
+      "subject": "Beşerî ve Ekonomik Coğrafya",
+      "topic": "Tarım",
+      "q": "Nadas uygulamasının temel amacı nedir?",
+      "a": "Toprağın su biriktirmesini ve yeniden verimli hâle gelmesini desteklemek.",
+      "explanation": "Kurak veya yarı kurak tarım alanlarında toprağın belirli bir süre ekilmeden bırakılmasıdır. Ancak erozyon ve verim kaybı gibi sakıncaları da olabilir.",
+      "exam": "Nadasın yaygınlığı yağış azlığı ve sulama olanaklarıyla ilişkilidir.",
+      "visual": "climate",
+      "visualCaption": "Ekim yapılmayan dönemde toprakta nem biriktirme"
+    },
+    {
+      "id": "bes-010",
+      "subject": "Beşerî ve Ekonomik Coğrafya",
+      "topic": "Ulaşım",
+      "q": "Denizyolu taşımacılığının özellikle öne çıktığı yük türü ve mesafe özelliği nedir?",
+      "a": "Ağır ve hacimli yüklerin uzun mesafelerde taşınması.",
+      "explanation": "Denizyolu, birim taşıma maliyeti bakımından büyük miktarlı yüklerde avantaj sağlayabilir; ancak hız ve kapıdan kapıya erişim bakımından sınırlılıkları vardır.",
+      "exam": "Ulaşım türlerini maliyet, hız, kapasite ve erişilebilirlik ölçütleriyle karşılaştır.",
+      "visual": "world",
+      "visualCaption": "Yüksek kapasite • uzun mesafe • düşük birim maliyet"
+    },
+    {
+      "id": "kit-005",
+      "subject": "Kıtalar ve Ülkeler",
+      "topic": "Afrika",
+      "q": "Nil Nehri hangi denize dökülür?",
+      "a": "Akdeniz'e.",
+      "explanation": "Nil, kuzey yönünde akarak Mısır'da geniş bir delta oluşturur ve Akdeniz'e ulaşır.",
+      "exam": "Afrika'nın büyük akarsularını döküldükleri deniz veya okyanusla eşleştir.",
+      "visual": "world",
+      "visualCaption": "Kuzey Afrika → Akdeniz"
+    },
+    {
+      "id": "kit-006",
+      "subject": "Kıtalar ve Ülkeler",
+      "topic": "Güney Amerika",
+      "q": "Amazon Havzası'nın doğal bitki örtüsünü hangi orman tipi oluşturur?",
+      "a": "Ekvatoral yağmur ormanları.",
+      "explanation": "Yıl boyunca sıcak ve yağışlı koşullar, gür ve çok katlı herdem yeşil ormanların gelişmesini sağlar.",
+      "exam": "Amazon: Güney Amerika; Kongo: Afrika; ikisi de ekvatoral yağmur ormanı kuşağındadır.",
+      "visual": "climate",
+      "visualCaption": "Yıl boyu sıcak ve yağışlı ekvatoral kuşak"
+    }
+  ]
+}
