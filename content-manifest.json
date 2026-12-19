@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "url": "content-pack-001.json",
+      "version": 1
+    }
+  ]
+}
