@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T04:21:28.144Z",
+  "cards": [
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kut ve töre",
+      "visual": "☀️ Gök Tanrı → 👑 Kut → 🏛️ Hükümdarlık",
+      "body": "Kut, hükümdara yönetme yetkisinin Gök Tanrı tarafından verildiği inancıdır. Töre ise toplumsal düzeni sağlayan yazısız hukuk kurallarıdır; hükümdar da töreye uymakla yükümlüdür.",
+      "remember": "Kut = yönetme yetkisi; töre = hukuk düzeni."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kurultay",
+      "visual": "👑 Hükümdar + 🏛️ Devlet ileri gelenleri",
+      "body": "Kurultay (toy), devlet işlerinin görüşüldüğü danışma meclisidir. Hükümdar kararlarında kurultayın görüşlerinden yararlanırdı.",
+      "remember": "Kurultay karar organından çok danışma meclisidir."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Kök Türkler",
+      "visual": "📅 552 → Bumin Kağan → I. Kök Türk",
+      "body": "Bumin Kağan 552'de I. Kök Türk Devleti'ni kurdu. Türk adını devlet adı olarak kullanan ilk Türk devletidir. II. Kök Türk Devleti 682'de Kutluk Kağan tarafından kuruldu.",
+      "remember": "552 kuruluş; Bumin Kağan."
+    },
+    {
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "title": "Orhun Yazıtları",
+      "visual": "🪨 Bilge Kağan • Kül Tigin • Tonyukuk",
+      "body": "8. yüzyılda dikilen Orhun Yazıtları, Türk dili ve tarihi açısından temel yazılı kaynaklardandır. Devlet yönetimi, bağımsızlık, birlik ve halka öğütler içerir.",
+      "remember": "Yazıtlar: Bilge Kağan, Kül Tigin ve Tonyukuk."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "İlk Türk-İslam eserleri",
+      "visual": "📘 Kutadgu Bilig | 📗 Divânu Lügati't-Türk | 📙 Atabetü'l-Hakayık",
+      "body": "Kutadgu Bilig: Yusuf Has Hacip, devlet yönetimi. Divânu Lügati't-Türk: Kaşgarlı Mahmud, Türkçe söz varlığı. Atabetü'l-Hakayık: Edip Ahmet Yükneki, ahlaki öğütler.",
+      "remember": "Yazar-eser eşleştirmelerini birlikte öğren."
+    },
+    {
+      "category": "Türk-İslam Tarihi",
+      "title": "Selçuklu dönüm noktaları",
+      "visual": "1040 Dandanakan → 1071 Malazgirt",
+      "body": "1040 Dandanakan Savaşı, Büyük Selçuklu Devleti'nin bağımsızlığını pekiştirdi. 1071 Malazgirt Zaferi Anadolu'ya Türk göçlerini ve fetihlerini hızlandırdı.",
+      "remember": "1040 = Dandanakan; 1071 = Malazgirt."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Rumeli'ye geçiş",
+      "visual": "Orhan Bey → 1353 Çimpe Kalesi → Rumeli",
+      "body": "Orhan Bey döneminde Çimpe Kalesi'nin alınması, Osmanlıların Rumeli'de kalıcı biçimde tutunmasının ilk önemli adımıdır.",
+      "remember": "Çimpe Kalesi, Rumeli'ye geçişle ilişkilidir."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Fetret Devri",
+      "visual": "1402 Ankara Savaşı → Taht mücadeleleri → 1413",
+      "body": "Yıldırım Bayezid'in Timur'a yenilmesiyle şehzadeler arasında taht mücadeleleri başladı. 1402-1413 arasındaki döneme Fetret Devri denir.",
+      "remember": "Fetret Devri: 1402-1413."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Tımar sistemi",
+      "visual": "🌾 Dirlik geliri → 🐎 Sipahi → 🛡️ Cebelü",
+      "body": "Devlet bazı vergi gelirlerini hizmet karşılığında tımarlı sipahilere bırakırdı. Sipahiler gelirleri oranında cebelü adı verilen atlı asker yetiştirirdi.",
+      "remember": "Tımar, taşrada asker yetiştirme ve düzeni sürdürme işlevi görür."
+    },
+    {
+      "category": "Osmanlı Tarihi",
+      "title": "Yenileşme kronolojisi",
+      "visual": "1808 Sened-i İttifak → 1839 Tanzimat → 1856 Islahat → 1876 Kanun-ı Esasi",
+      "body": "Sened-i İttifak ayanlarla yapıldı. Tanzimat ve Islahat fermanları yenileşme düzenlemeleridir. Kanun-ı Esasi 1876'da ilan edilerek anayasal yönetime geçildi.",
+      "remember": "Tarihleri belgelerin temel özellikleriyle eşleştir."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Millî Mücadele kronolojisi",
+      "visual": "19 Mayıs 1919 → 23 Nisan 1920 → 30 Ağustos 1922 → 24 Temmuz 1923",
+      "body": "Mustafa Kemal'in Samsun'a çıkışı, TBMM'nin açılması, Büyük Taarruz zaferi ve Lozan Antlaşması Millî Mücadele'nin temel dönüm noktalarıdır.",
+      "remember": "Samsun – TBMM – Büyük Taarruz – Lozan sırası."
+    },
+    {
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "title": "Cumhuriyet reformları",
+      "visual": "3 Mart 1924 → Eğitimde birlik ve halifeliğin kaldırılması",
+      "body": "3 Mart 1924'te halifelik kaldırıldı ve Tevhid-i Tedrisat Kanunu kabul edildi. Eğitim kurumlarının tek çatı altında toplanması hedeflendi. Yeni Türk harfleri 1928'de kabul edildi.",
+      "remember": "3 Mart 1924: Halifelik + Tevhid-i Tedrisat."
+    },
+    {
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "title": "Soğuk Savaş ve NATO",
+      "visual": "1947 Truman → 1948 Marshall → 1949 NATO → 1952 Türkiye",
+      "body": "II. Dünya Savaşı sonrasında iki kutuplu dünya düzeni oluştu. Truman Doktrini ve Marshall Planı Batı Bloku'yla yakınlaşmayı destekledi. NATO 1949'da kuruldu; Türkiye 1952'de üye oldu.",
+      "remember": "NATO 1949; Türkiye'nin üyeliği 1952."
+    }
+  ]
+}
