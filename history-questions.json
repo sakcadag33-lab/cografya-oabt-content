@@ -1,17 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-20",
   "questions": [
     {
       "id": "ags-tar-019",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "İslamiyet öncesi Türk devletlerinde hükümdarlık yetkisinin Gök Tanrı tarafından verildiğine inanılmasına ne ad verilir?",
-      "options": [
-        "Kut",
-        "Töre",
-        "Ülüş",
-        "Kurultay"
-      ],
+      "options": ["Kut", "Töre", "Ülüş", "Kurultay"],
       "answer": 0,
       "explanation": "Kut anlayışına göre hükümdara yönetme yetkisi Gök Tanrı tarafından verilirdi. Kut'un hanedanın erkek üyelerine ait kabul edilmesi taht mücadelelerine zemin hazırlayabilirdi.",
       "visualHint": "☀️ Gök Tanrı → Kut → Hükümdarlık yetkisi"
@@ -20,12 +15,7 @@
       "id": "ags-tar-020",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Eski Türklerde yazısız hukuk kurallarının ve toplumsal düzenin genel adı hangisidir?",
-      "options": [
-        "Yuğ",
-        "Töre",
-        "Şölen",
-        "Balbal"
-      ],
+      "options": ["Yuğ", "Töre", "Şölen", "Balbal"],
       "answer": 1,
       "explanation": "Töre; gelenek, görenek ve kurallara dayanan hukuk düzenidir. Hükümdar dâhil toplumun bütün üyeleri töreye uymakla yükümlüydü.",
       "visualHint": "⚖️ Töre = gelenek + hukuk + toplumsal düzen"
@@ -34,12 +24,7 @@
       "id": "ags-tar-021",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Avrupa Hun Devleti'nin en güçlü dönemini yaşatan hükümdar kimdir?",
-      "options": [
-        "Balamir",
-        "Rua",
-        "Attila",
-        "Mete Han"
-      ],
+      "options": ["Balamir", "Rua", "Attila", "Mete Han"],
       "answer": 2,
       "explanation": "Attila döneminde Avrupa Hunları Doğu ve Batı Roma üzerinde büyük baskı kurdu; Balkan ve Galya seferleri düzenlendi.",
       "visualHint": "🗺️ Avrupa Hunları → Attila → Doğu ve Batı Roma seferleri"
@@ -48,12 +33,7 @@
       "id": "ags-tar-022",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "İlk Türk devletlerinde devlet işlerinin görüşüldüğü danışma meclisine ne ad verilirdi?",
-      "options": [
-        "Kurultay",
-        "Divan-ı Hümayun",
-        "Toygun",
-        "Lonca"
-      ],
+      "options": ["Kurultay", "Divan-ı Hümayun", "Toygun", "Lonca"],
       "answer": 0,
       "explanation": "Kurultay (toy), devlet işlerinin görüşüldüğü danışma meclisiydi. Hükümdar kararlarında kurultayın görüşlerinden yararlanırdı.",
       "visualHint": "🏛️ Hükümdar + devlet ileri gelenleri = Kurultay"
@@ -62,12 +42,7 @@
       "id": "ags-tar-023",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Uygurların Manihaizm'i benimsemesi aşağıdaki sonuçlardan hangisini desteklemiştir?",
-      "options": [
-        "Denizcilikte ilerlemelerini",
-        "Yerleşik yaşam ve sanat faaliyetlerinin gelişmesini",
-        "Orta Asya'dan tamamen ayrılmalarını",
-        "İkili teşkilatın sona ermesini"
-      ],
+      "options": ["Denizcilikte ilerlemelerini", "Yerleşik yaşam ve sanat faaliyetlerinin gelişmesini", "Orta Asya'dan tamamen ayrılmalarını", "İkili teşkilatın sona ermesini"],
       "answer": 1,
       "explanation": "Manihaizm'in savaşçılığı sınırlayan etkisi, tarım ve ticaretin gelişmesiyle birlikte Uygurlarda yerleşik hayatı ve şehir kültürünü destekledi.",
       "visualHint": "🌾 Tarım + ticaret + şehirler → Yerleşik Uygur kültürü"
@@ -76,12 +51,7 @@
       "id": "ags-tar-024",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Orhun Yazıtları'nda Türk milletine öğüt veren ve devlet yönetimine ilişkin değerlendirmeler yapan hükümdar kimdir?",
-      "options": [
-        "Kül Tigin",
-        "Bilge Kağan",
-        "Tonyukuk",
-        "Mukan Kağan"
-      ],
+      "options": ["Kül Tigin", "Bilge Kağan", "Tonyukuk", "Mukan Kağan"],
       "answer": 1,
       "explanation": "Bilge Kağan Yazıtı'nda hükümdar, Türk milletine seslenerek devletin kuruluşunu, mücadeleleri ve birlik olmanın önemini anlatır.",
       "visualHint": "🪨 Orhun Yazıtları: Bilge Kağan – Kül Tigin – Tonyukuk"
@@ -90,12 +60,7 @@
       "id": "ags-tar-025",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Türklerin Çin'e karşı bağımsızlık mücadelesiyle öne çıkan ve I. Kök Türk Devleti'ni kuran hükümdar kimdir?",
-      "options": [
-        "Bumin Kağan",
-        "İstemi Yabgu",
-        "Kapgan Kağan",
-        "Mete Han"
-      ],
+      "options": ["Bumin Kağan", "İstemi Yabgu", "Kapgan Kağan", "Mete Han"],
       "answer": 0,
       "explanation": "Bumin Kağan, 552'de Juan-Juan egemenliğine son vererek I. Kök Türk Devleti'ni kurdu. İstemi Yabgu batı kanadının yönetiminde etkili oldu.",
       "visualHint": "📅 552 → Bumin Kağan → I. Kök Türk Devleti"
@@ -104,12 +69,7 @@
       "id": "ags-tar-026",
       "category": "İslamiyet Öncesi Türk Tarihi",
       "question": "Türk tarihinde bilinen ilk yazılı antlaşma olarak kabul edilen Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
-      "options": [
-        "Hititler – Mısırlılar",
-        "Asurlular – Babilliler",
-        "Urartular – Frigler",
-        "Persler – Yunanlar"
-      ],
+      "options": ["Hititler – Mısırlılar", "Asurlular – Babilliler", "Urartular – Frigler", "Persler – Yunanlar"],
       "answer": 0,
       "explanation": "MÖ 13. yüzyılda Hititler ile Mısırlılar arasında yapılan Kadeş Antlaşması, bilinen en eski yazılı antlaşmalardan biridir.",
       "visualHint": "📜 Kadeş: Hititler ↔ Mısırlılar"
@@ -118,12 +78,7 @@
       "id": "ags-tar-027",
       "category": "Türk-İslam Tarihi",
       "question": "Karahanlı hükümdarı Satuk Buğra Han'ın İslamiyet'i kabul etmesi Türk tarihi açısından hangi gelişmenin göstergesidir?",
-      "options": [
-        "İlk Türk-İslam devletinin ortaya çıkış sürecinin",
-        "Anadolu'da siyasi birliğin kurulmasının",
-        "Osmanlı Devleti'nin kuruluşunun",
-        "Abbasi halifeliğinin sona ermesinin"
-      ],
+      "options": ["İlk Türk-İslam devletinin ortaya çıkış sürecinin", "Anadolu'da siyasi birliğin kurulmasının", "Osmanlı Devleti'nin kuruluşunun", "Abbasi halifeliğinin sona ermesinin"],
       "answer": 0,
       "explanation": "Karahanlılar, İslamiyet'i benimseyen ilk büyük Türk hanedanlarından biri oldu. Satuk Buğra Han'ın Müslüman olması bu dönüşümün simgesidir.",
       "visualHint": "☪️ Karahanlılar → Satuk Buğra Han → İslamiyet"
@@ -132,12 +87,7 @@
       "id": "ags-tar-028",
       "category": "Türk-İslam Tarihi",
       "question": "Kutadgu Bilig adlı eserin temel amacı aşağıdakilerden hangisidir?",
-      "options": [
-        "Türkçenin söz varlığını Araplara öğretmek",
-        "Devlet yönetimi ve ideal hükümdarlık hakkında öğüt vermek",
-        "Tasavvufi şiirleri bir araya getirmek",
-        "Coğrafi keşifleri anlatmak"
-      ],
+      "options": ["Türkçenin söz varlığını Araplara öğretmek", "Devlet yönetimi ve ideal hükümdarlık hakkında öğüt vermek", "Tasavvufi şiirleri bir araya getirmek", "Coğrafi keşifleri anlatmak"],
       "answer": 1,
       "explanation": "Yusuf Has Hacip'in Kutadgu Bilig'i, mutluluk veren bilgi anlamına gelir; adalet, akıl, saadet ve devlet yönetimi üzerine öğütler içerir.",
       "visualHint": "📘 Kutadgu Bilig → Yusuf Has Hacip → Siyasetname/öğüt"
@@ -146,12 +96,7 @@
       "id": "ags-tar-029",
       "category": "Türk-İslam Tarihi",
       "question": "Büyük Selçuklu Devleti'nin Bizans'a karşı kazandığı ve Anadolu'nun Türk yerleşimine açılmasını hızlandıran savaş hangisidir?",
-      "options": [
-        "Dandanakan",
-        "Pasinler",
-        "Malazgirt",
-        "Miryokefalon"
-      ],
+      "options": ["Dandanakan", "Pasinler", "Malazgirt", "Miryokefalon"],
       "answer": 2,
       "explanation": "1071 Malazgirt Zaferi, Anadolu'ya yönelik Türk göçlerini ve fetihlerini hızlandırdı. Anadolu'nun Türkleşme sürecinde dönüm noktası oldu.",
       "visualHint": "📅 1071 → Malazgirt → Anadolu'ya Türk göçleri hızlandı"
@@ -160,12 +105,7 @@
       "id": "ags-tar-030",
       "category": "Türk-İslam Tarihi",
       "question": "Büyük Selçuklu Devleti'nin Gaznelilere karşı kazandığı Dandanakan Savaşı'nın (1040) en önemli sonucu nedir?",
-      "options": [
-        "Anadolu'nun kapılarının açılması",
-        "Büyük Selçuklu Devleti'nin kuruluşunun kesinleşmesi",
-        "Haçlı Seferleri'nin başlaması",
-        "Abbasi halifeliğinin sona ermesi"
-      ],
+      "options": ["Anadolu'nun kapılarının açılması", "Büyük Selçuklu Devleti'nin kuruluşunun kesinleşmesi", "Haçlı Seferleri'nin başlaması", "Abbasi halifeliğinin sona ermesi"],
       "answer": 1,
       "explanation": "1040 Dandanakan Savaşı'nda Gaznelileri yenen Selçuklular bağımsızlıklarını ve devletlerini kesin biçimde ortaya koydu.",
       "visualHint": "📅 1040 → Dandanakan → Büyük Selçuklu Devleti"
@@ -174,12 +114,7 @@
       "id": "ags-tar-031",
       "category": "Türk-İslam Tarihi",
       "question": "İlk Türk-İslam edebî eserlerinden Atabetü'l-Hakayık'ın yazarı kimdir?",
-      "options": [
-        "Ahmet Yesevi",
-        "Edip Ahmet Yükneki",
-        "Kaşgarlı Mahmud",
-        "Yusuf Has Hacip"
-      ],
+      "options": ["Ahmet Yesevi", "Edip Ahmet Yükneki", "Kaşgarlı Mahmud", "Yusuf Has Hacip"],
       "answer": 1,
       "explanation": "Edip Ahmet Yükneki'nin Atabetü'l-Hakayık adlı eseri ahlaki ve dinî öğütler içeren didaktik bir eserdir.",
       "visualHint": "📚 Atabetü'l-Hakayık → Edip Ahmet Yükneki"
@@ -188,12 +123,7 @@
       "id": "ags-tar-032",
       "category": "Türk-İslam Tarihi",
       "question": "Türkiye Selçuklu Devleti'nin kurucusu kimdir?",
-      "options": [
-        "Süleyman Şah",
-        "I. Kılıç Arslan",
-        "I. Mesut",
-        "Alaeddin Keykubad"
-      ],
+      "options": ["Süleyman Şah", "I. Kılıç Arslan", "I. Mesut", "Alaeddin Keykubad"],
       "answer": 0,
       "explanation": "Kutalmışoğlu Süleyman Şah, Anadolu'da Türkiye Selçuklu Devleti'ni kurdu ve İznik'i merkez yaptı.",
       "visualHint": "🏰 Süleyman Şah → Türkiye Selçuklu Devleti → İznik"
@@ -202,12 +132,7 @@
       "id": "ags-tar-033",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Beyliği'nin kısa sürede büyümesinde etkili olan faktörlerden biri aşağıdakilerden hangisidir?",
-      "options": [
-        "Bizans sınırında uç beyliği konumunda bulunması",
-        "Deniz aşırı sömürgeler kurması",
-        "Sanayi Devrimi'ni başlatması",
-        "Coğrafi keşifleri yönetmesi"
-      ],
+      "options": ["Bizans sınırında uç beyliği konumunda bulunması", "Deniz aşırı sömürgeler kurması", "Sanayi Devrimi'ni başlatması", "Coğrafi keşifleri yönetmesi"],
       "answer": 0,
       "explanation": "Bizans sınırında bulunması, fetih ve gazâ faaliyetlerini kolaylaştırdı. Ayrıca Bizans'ın zayıflığı ve Anadolu'daki siyasi parçalanmışlık büyümeyi destekledi.",
       "visualHint": "🗺️ Uç bölgesi + Bizans'ın zayıflığı → Osmanlı genişlemesi"
@@ -216,12 +141,7 @@
       "id": "ags-tar-034",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Devleti'nde Rumeli'de kalıcı hâkimiyetin başlangıcını simgeleyen gelişme hangisidir?",
-      "options": [
-        "İstanbul'un fethi",
-        "Çimpe Kalesi'nin alınması",
-        "Ankara Savaşı",
-        "Otlukbeli Savaşı"
-      ],
+      "options": ["İstanbul'un fethi", "Çimpe Kalesi'nin alınması", "Ankara Savaşı", "Otlukbeli Savaşı"],
       "answer": 1,
       "explanation": "Orhan Bey döneminde Bizans'tan alınan Çimpe Kalesi, Osmanlıların Rumeli'de kalıcı biçimde tutunmasının ilk önemli adımıdır.",
       "visualHint": "⚔️ Orhan Bey → 1353 Çimpe Kalesi → Rumeli'ye geçiş"
@@ -230,12 +150,7 @@
       "id": "ags-tar-035",
       "category": "Osmanlı Tarihi",
       "question": "Ankara Savaşı'nın (1402) Osmanlı Devleti açısından doğrudan sonucu hangisidir?",
-      "options": [
-        "İstanbul'un fethedilmesi",
-        "Fetret Devri'nin başlaması",
-        "Balkanlarda Osmanlı hâkimiyetinin sona ermesi",
-        "Yeniçeri Ocağı'nın kurulması"
-      ],
+      "options": ["İstanbul'un fethedilmesi", "Fetret Devri'nin başlaması", "Balkanlarda Osmanlı hâkimiyetinin sona ermesi", "Yeniçeri Ocağı'nın kurulması"],
       "answer": 1,
       "explanation": "Yıldırım Bayezid'in Timur'a yenilmesi ve esir düşmesiyle şehzadeler arasında taht mücadeleleri başladı; 1402-1413 arasında Fetret Devri yaşandı.",
       "visualHint": "📅 1402 Ankara → Timur zaferi → 1402–1413 Fetret Devri"
@@ -244,12 +159,7 @@
       "id": "ags-tar-036",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Devleti'nin Balkanlarda Haçlılara karşı kazandığı ilk büyük meydan savaşı hangisidir?",
-      "options": [
-        "Varna",
-        "I. Kosova",
-        "Niğbolu",
-        "Mohaç"
-      ],
+      "options": ["Varna", "I. Kosova", "Niğbolu", "Mohaç"],
       "answer": 1,
       "explanation": "1389 I. Kosova Savaşı, I. Murad döneminde kazanıldı ve Osmanlıların Balkanlardaki ilerleyişini güçlendirdi.",
       "visualHint": "📅 1389 → I. Kosova → I. Murad"
@@ -258,12 +168,7 @@
       "id": "ags-tar-037",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Devleti'nde devşirme sisteminin temel amacı aşağıdakilerden hangisidir?",
-      "options": [
-        "Tımar topraklarını özel mülke dönüştürmek",
-        "Merkezî yönetim ve kapıkulu kadrolarına insan kaynağı sağlamak",
-        "Esnaf teşkilatını yönetmek",
-        "Deniz ticaretini geliştirmek"
-      ],
+      "options": ["Tımar topraklarını özel mülke dönüştürmek", "Merkezî yönetim ve kapıkulu kadrolarına insan kaynağı sağlamak", "Esnaf teşkilatını yönetmek", "Deniz ticaretini geliştirmek"],
       "answer": 1,
       "explanation": "Devşirme sistemiyle belirli koşullardaki gayrimüslim çocuklar eğitilerek kapıkulu askerî ve yönetici kadrolarına yetiştirildi.",
       "visualHint": "👦 Devşirme → Eğitim → Kapıkulu askeri / yönetici"
@@ -272,12 +177,7 @@
       "id": "ags-tar-038",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı klasik döneminde dirlik topraklarının gelirleri karşılığında asker yetiştirilmesine dayanan sistem hangisidir?",
-      "options": [
-        "İltizam",
-        "Tımar",
-        "Mukataa",
-        "Malikâne"
-      ],
+      "options": ["İltizam", "Tımar", "Mukataa", "Malikâne"],
       "answer": 1,
       "explanation": "Tımar sisteminde devlet, vergi gelirlerinin bir bölümünü hizmet karşılığında sipahilere bırakır; sipahiler de cebelü yetiştirirdi.",
       "visualHint": "🌾 Dirlik geliri → Sipahi → Cebelü"
@@ -286,12 +186,7 @@
       "id": "ags-tar-039",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Devleti'nin doğuda Safevilerle yaptığı ve 1555'te imzalanan ilk resmî antlaşma hangisidir?",
-      "options": [
-        "Kasr-ı Şirin",
-        "Amasya Antlaşması",
-        "Ferhat Paşa Antlaşması",
-        "Zitvatorok"
-      ],
+      "options": ["Kasr-ı Şirin", "Amasya Antlaşması", "Ferhat Paşa Antlaşması", "Zitvatorok"],
       "answer": 1,
       "explanation": "Kanuni Sultan Süleyman döneminde imzalanan Amasya Antlaşması, Osmanlı-Safevi ilişkilerinde önemli bir diplomatik uzlaşmadır.",
       "visualHint": "📅 1555 → Amasya Antlaşması → Osmanlı–Safevi"
@@ -300,12 +195,7 @@
       "id": "ags-tar-040",
       "category": "Osmanlı Tarihi",
       "question": "Osmanlı Devleti'nde ilk Türk matbaasını kuran kişi kimdir?",
-      "options": [
-        "İbrahim Müteferrika",
-        "Takiyüddin",
-        "Evliya Çelebi",
-        "Kâtip Çelebi"
-      ],
+      "options": ["İbrahim Müteferrika", "Takiyüddin", "Evliya Çelebi", "Kâtip Çelebi"],
       "answer": 0,
       "explanation": "İbrahim Müteferrika ve Sait Efendi'nin girişimiyle Müslümanların kullandığı ilk Türk matbaası 1727'de kuruldu; ilk basılan eser Vankulu Lügati'dir.",
       "visualHint": "🖨️ 1727 → İbrahim Müteferrika → Türk matbaası"
@@ -314,12 +204,7 @@
       "id": "ags-tar-041",
       "category": "Osmanlı Tarihi",
       "question": "Sened-i İttifak'ın (1808) Osmanlı siyasi tarihinde önem taşımasının temel nedeni nedir?",
-      "options": [
-        "Padişahın yetkilerinin ilk kez anayasal güvenceye alınması",
-        "Ayanların varlığının ve bazı haklarının padişahça tanınması",
-        "Meşrutiyetin ilan edilmesi",
-        "Saltanatın kaldırılması"
-      ],
+      "options": ["Padişahın yetkilerinin ilk kez anayasal güvenceye alınması", "Ayanların varlığının ve bazı haklarının padişahça tanınması", "Meşrutiyetin ilan edilmesi", "Saltanatın kaldırılması"],
       "answer": 1,
       "explanation": "Sened-i İttifak, II. Mahmud ile ayanlar arasında imzalandı. Ayanların varlığı ve bazı yükümlülükleri tanındı; padişah otoritesinin sınırlandırılması bakımından önemlidir.",
       "visualHint": "📜 1808 → II. Mahmud + Ayanlar → Sened-i İttifak"
@@ -328,12 +213,7 @@
       "id": "ags-tar-042",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Mondros Ateşkes Antlaşması'nın İtilaf Devletlerine işgal olanağı sağlayan en önemli maddesi hangisidir?",
-      "options": [
-        "Boğazların açılması",
-        "7. madde",
-        "Ordunun terhis edilmesi",
-        "Haberleşmenin denetlenmesi"
-      ],
+      "options": ["Boğazların açılması", "7. madde", "Ordunun terhis edilmesi", "Haberleşmenin denetlenmesi"],
       "answer": 1,
       "explanation": "7. madde, İtilaf Devletlerine güvenliklerini tehdit eden bir durum ortaya çıktığında herhangi bir stratejik noktayı işgal etme hakkı tanıyordu.",
       "visualHint": "📜 Mondros 7. madde → Güvenlik bahanesiyle işgal"
@@ -342,12 +222,7 @@
       "id": "ags-tar-043",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Erzurum Kongresi'nde alınan ve millî sınırlar içinde vatanın bir bütün olduğunu vurgulayan karar hangisidir?",
-      "options": [
-        "Manda ve himaye kabul edilemez",
-        "Millî sınırlar içinde vatan bir bütündür, parçalanamaz",
-        "Saltanat kaldırılmalıdır",
-        "Yeni Türk harfleri kabul edilmelidir"
-      ],
+      "options": ["Manda ve himaye kabul edilemez", "Millî sınırlar içinde vatan bir bütündür, parçalanamaz", "Saltanat kaldırılmalıdır", "Yeni Türk harfleri kabul edilmelidir"],
       "answer": 1,
       "explanation": "Bu karar, vatanın bölünmez bütünlüğünü ve millî bağımsızlığı esas aldı. Erzurum Kongresi bölgesel toplanmasına rağmen ulusal kararlar aldı.",
       "visualHint": "🗺️ Erzurum Kongresi → Vatan bir bütündür, parçalanamaz"
@@ -356,12 +231,7 @@
       "id": "ags-tar-044",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Misakımillî kararları hangi mecliste kabul edilmiştir?",
-      "options": [
-        "I. TBMM",
-        "Son Osmanlı Mebusan Meclisi",
-        "Temsil Heyeti",
-        "II. TBMM"
-      ],
+      "options": ["I. TBMM", "Son Osmanlı Mebusan Meclisi", "Temsil Heyeti", "II. TBMM"],
       "answer": 1,
       "explanation": "Misakımillî, Son Osmanlı Mebusan Meclisi tarafından 28 Ocak 1920'de kabul edildi. Kararlar millî sınırları ve bağımsızlık hedefini ortaya koydu.",
       "visualHint": "📅 28 Ocak 1920 → Son Osmanlı Mebusan Meclisi → Misakımillî"
@@ -370,12 +240,7 @@
       "id": "ags-tar-045",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "TBMM'nin açılmasıyla aşağıdaki ilkelerden hangisi doğrudan kurumsal bir temel kazanmıştır?",
-      "options": [
-        "Millî egemenlik",
-        "Saltanat yönetimi",
-        "Ümmetçilik",
-        "Mandacılık"
-      ],
+      "options": ["Millî egemenlik", "Saltanat yönetimi", "Ümmetçilik", "Mandacılık"],
       "answer": 0,
       "explanation": "23 Nisan 1920'de TBMM'nin açılmasıyla egemenliğin millete ait olduğu anlayışı kurumsallaştı.",
       "visualHint": "🏛️ 23 Nisan 1920 → TBMM → Millî egemenlik"
@@ -384,12 +249,7 @@
       "id": "ags-tar-046",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Sakarya Meydan Muharebesi'nin kazanılmasından sonra imzalanan ve Fransa'nın TBMM'yi tanımasını sağlayan antlaşma hangisidir?",
-      "options": [
-        "Gümrü",
-        "Moskova",
-        "Ankara",
-        "Kars"
-      ],
+      "options": ["Gümrü", "Moskova", "Ankara", "Kars"],
       "answer": 2,
       "explanation": "20 Ekim 1921 Ankara Antlaşması ile Fransa, TBMM Hükûmeti'ni tanıdı ve Güney Cephesi'ndeki çatışmalar sona erdi.",
       "visualHint": "📅 20 Ekim 1921 → Ankara Antlaşması → Fransa ile uzlaşma"
@@ -398,12 +258,7 @@
       "id": "ags-tar-047",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Lozan Barış Antlaşması'nda çözülemeyip daha sonra Türkiye ile İngiltere arasında görüşülen sorun hangisidir?",
-      "options": [
-        "Kapitülasyonlar",
-        "Musul sorunu",
-        "Azınlıkların statüsü",
-        "Dış borçlar"
-      ],
+      "options": ["Kapitülasyonlar", "Musul sorunu", "Azınlıkların statüsü", "Dış borçlar"],
       "answer": 1,
       "explanation": "Musul meselesi Lozan'da çözülemedi. Konunun Türkiye ile İngiltere arasında görüşülmesi kararlaştırıldı; 1926 Ankara Antlaşması'yla Musul Irak'a bırakıldı.",
       "visualHint": "🗺️ Lozan 1923 → Musul ertelendi → Ankara Antlaşması 1926"
@@ -412,12 +267,7 @@
       "id": "ags-tar-048",
       "category": "İnkılap Tarihi ve Atatürkçülük",
       "question": "Tevhid-i Tedrisat Kanunu'nun temel amacı aşağıdakilerden hangisidir?",
-      "options": [
-        "Eğitim kurumlarını tek çatı altında toplamak",
-        "Özel mülkiyeti kaldırmak",
-        "Çok partili hayata geçmek",
-        "Kapitülasyonları sona erdirmek"
-      ],
+      "options": ["Eğitim kurumlarını tek çatı altında toplamak", "Özel mülkiyeti kaldırmak", "Çok partili hayata geçmek", "Kapitülasyonları sona erdirmek"],
       "answer": 0,
       "explanation": "3 Mart 1924 tarihli Tevhid-i Tedrisat Kanunu ile eğitim-öğretim kurumları Millî Eğitim Bakanlığına bağlanarak eğitimde birlik sağlanmak istendi.",
       "visualHint": "📚 3 Mart 1924 → Tevhid-i Tedrisat → Eğitimde birlik"
@@ -426,12 +276,7 @@
       "id": "ags-tar-049",
       "category": "Çağdaş Türk ve Dünya Tarihi",
       "question": "II. Dünya Savaşı sonrasında Türkiye'nin Batı Bloku ile yakınlaşmasında etkili olan gelişmelerden biri hangisidir?",
-      "options": [
-        "Truman Doktrini ve Marshall Planı",
-        "Bağdat Paktı'nın dağılması",
-        "Varşova Paktı'nın kurulması",
-        "Süveyş Krizi"
-      ],
+      "options": ["Truman Doktrini ve Marshall Planı", "Bağdat Paktı'nın dağılması", "Varşova Paktı'nın kurulması", "Süveyş Krizi"],
       "answer": 0,
       "explanation": "1947 Truman Doktrini ve 1948'de uygulamaya konulan Marshall Planı, Türkiye'nin ABD ve Batı Bloku ile ilişkilerini güçlendirdi.",
       "visualHint": "🌍 1947 Truman Doktrini → 1948 Marshall Planı → Batı ile yakınlaşma"
@@ -440,15 +285,100 @@
       "id": "ags-tar-050",
       "category": "Çağdaş Türk ve Dünya Tarihi",
       "question": "Türkiye'nin NATO'ya üye olduğu yıl hangisidir?",
-      "options": [
-        "1945",
-        "1949",
-        "1952",
-        "1955"
-      ],
+      "options": ["1945", "1949", "1952", "1955"],
       "answer": 2,
       "explanation": "Türkiye, Kore Savaşı'na asker göndermesinin de etkisiyle 18 Şubat 1952'de NATO'ya üye oldu.",
       "visualHint": "📅 1952 → Türkiye NATO üyesi"
+    },
+    {
+      "id": "ags-tar-051",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Orta Asya'da kurulan ilk Türk devleti olarak kabul edilen devlet hangisidir?",
+      "options": ["Asya Hun Devleti", "I. Kök Türk Devleti", "Uygur Devleti", "Avrupa Hun Devleti"],
+      "answer": 0,
+      "explanation": "Asya Hun Devleti, kaynaklarda teşkilatlı ilk Türk devleti olarak kabul edilir. Teoman ve Mete Han dönemleriyle tanınır.",
+      "visualHint": "🏹 İlk teşkilatlı Türk devleti → Asya Hunları"
+    },
+    {
+      "id": "ags-tar-052",
+      "category": "İslamiyet Öncesi Türk Tarihi",
+      "question": "Onlu askerî sistemi geliştirerek Türk ordusunun teşkilatlanmasında önemli rol oynayan hükümdar kimdir?",
+      "options": ["Attila", "Mete Han", "Bumin Kağan", "Bilge Kağan"],
+      "answer": 1,
+      "explanation": "Mete Han'a atfedilen onlu sistemde ordu; on, yüz, bin ve on bin kişilik birlikler hâlinde düzenlenirdi.",
+      "visualHint": "🔟 Onlu sistem → Mete Han"
+    },
+    {
+      "id": "ags-tar-053",
+      "category": "Türk-İslam Tarihi",
+      "question": "Nizamiye Medreselerinin kurulmasında öncü olan Büyük Selçuklu veziri kimdir?",
+      "options": ["Amidülmülk Kündürî", "Nizamülmülk", "Hasan Sabbah", "Sencer"],
+      "answer": 1,
+      "explanation": "Vezir Nizamülmülk, Büyük Selçuklu Devleti'nde eğitim ve devlet kadrolarını güçlendirmek amacıyla Nizamiye Medreselerinin kurulmasını destekledi.",
+      "visualHint": "🏫 Büyük Selçuklu → Nizamülmülk → Nizamiye Medreseleri"
+    },
+    {
+      "id": "ags-tar-054",
+      "category": "Türk-İslam Tarihi",
+      "question": "Anadolu'da kurulan ilk Türk beyliklerinden biri olan Saltukluların merkezi neresidir?",
+      "options": ["Erzurum", "Diyarbakır", "İzmir", "Sinop"],
+      "answer": 0,
+      "explanation": "Saltuklular, Malazgirt Zaferi sonrasında Erzurum ve çevresinde kurulan ilk dönem Anadolu Türk beyliklerindendir.",
+      "visualHint": "🗺️ Saltuklular → Erzurum"
+    },
+    {
+      "id": "ags-tar-055",
+      "category": "Osmanlı Tarihi",
+      "question": "İstanbul'u fethederek Bizans İmparatorluğu'na son veren Osmanlı padişahı kimdir?",
+      "options": ["II. Murad", "Fatih Sultan Mehmet", "Yavuz Sultan Selim", "Kanuni Sultan Süleyman"],
+      "answer": 1,
+      "explanation": "II. Mehmet, 1453'te İstanbul'u fethederek Bizans İmparatorluğu'na son verdi ve Osmanlı Devleti'nin siyasi gücünü artırdı.",
+      "visualHint": "📅 1453 → II. Mehmet → İstanbul'un fethi"
+    },
+    {
+      "id": "ags-tar-056",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı Devleti'nde ilk kez anayasal yönetime geçişi sağlayan gelişme hangisidir?",
+      "options": ["Tanzimat Fermanı", "Islahat Fermanı", "I. Meşrutiyet'in ilanı", "Sened-i İttifak"],
+      "answer": 2,
+      "explanation": "1876'da Kanun-ı Esasi'nin ilanı ve Meclis-i Mebusan'ın açılmasıyla Osmanlı Devleti'nde I. Meşrutiyet dönemi başladı.",
+      "visualHint": "📜 1876 → Kanun-ı Esasi → I. Meşrutiyet"
+    },
+    {
+      "id": "ags-tar-057",
+      "category": "Osmanlı Tarihi",
+      "question": "Osmanlı Devleti'nin Kuzey Afrika'da kaybettiği son toprak parçası hangi antlaşmayla elinden çıkmıştır?",
+      "options": ["Uşi Antlaşması", "Berlin Antlaşması", "Londra Antlaşması", "Bükreş Antlaşması"],
+      "answer": 0,
+      "explanation": "1912 Uşi Antlaşması'yla Trablusgarp ve Bingazi'nin yönetimi İtalya'ya bırakıldı. Böylece Osmanlı'nın Kuzey Afrika'daki varlığı sona erdi.",
+      "visualHint": "📅 1912 → Uşi Antlaşması → Trablusgarp ve Bingazi"
+    },
+    {
+      "id": "ags-tar-058",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Amasya Genelgesi'nde millî mücadelenin gerekçesi ve yöntemiyle ilgili hangi temel düşünce vurgulanmıştır?",
+      "options": ["Milletin bağımsızlığını yine milletin azim ve kararının kurtaracağı", "Manda yönetiminin zorunlu olduğu", "Saltanatın güçlendirilmesi gerektiği", "Yalnızca bölgesel direniş yapılacağı"],
+      "answer": 0,
+      "explanation": "22 Haziran 1919 tarihli Amasya Genelgesi, millî egemenliğe dayalı bağımsızlık mücadelesinin gerekçe ve yöntemini ortaya koydu.",
+      "visualHint": "📜 Amasya Genelgesi → Milletin azim ve kararı"
+    },
+    {
+      "id": "ags-tar-059",
+      "category": "İnkılap Tarihi ve Atatürkçülük",
+      "question": "Cumhuriyetin ilanından sonra Türkiye Cumhuriyeti'nin ilk cumhurbaşkanı kim seçilmiştir?",
+      "options": ["İsmet İnönü", "Mustafa Kemal Atatürk", "Kazım Karabekir", "Fevzi Çakmak"],
+      "answer": 1,
+      "explanation": "29 Ekim 1923'te cumhuriyet ilan edildi ve Mustafa Kemal Atatürk TBMM tarafından ilk cumhurbaşkanı seçildi.",
+      "visualHint": "📅 29 Ekim 1923 → Cumhuriyet → İlk cumhurbaşkanı Atatürk"
+    },
+    {
+      "id": "ags-tar-060",
+      "category": "Çağdaş Türk ve Dünya Tarihi",
+      "question": "Birleşmiş Milletler Teşkilatı hangi yıl kurulmuştur?",
+      "options": ["1919", "1939", "1945", "1949"],
+      "answer": 2,
+      "explanation": "Birleşmiş Milletler Antlaşması 1945'te yürürlüğe girdi ve teşkilat, II. Dünya Savaşı sonrasında uluslararası barış ve güvenliği korumak amacıyla kuruldu.",
+      "visualHint": "🌍 1945 → Birleşmiş Milletler"
     }
   ]
 }
