@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T04:21:28.147Z",
+  "rules": [
+    {
+      "pattern": "kut|hükümdarlık yetkisi",
+      "name": "KUT ANLAYIŞI",
+      "kind": "kut",
+      "tag": "Gök Tanrı → yönetme yetkisi"
+    },
+    {
+      "pattern": "töre|hukuk",
+      "name": "TÖRE",
+      "kind": "law",
+      "tag": "Gelenek · hukuk · düzen"
+    },
+    {
+      "pattern": "kurultay|toy|danışma meclisi",
+      "name": "KURULTAY",
+      "kind": "council",
+      "tag": "Devlet büyükleri danışma meclisinde"
+    },
+    {
+      "pattern": "kök türk|bumin|552|orhun|yazıt|bilge kağan|kül tigin|tonyukuk",
+      "name": "KÖK TÜRKLER VE ORHUN",
+      "kind": "stele",
+      "tag": "Taşa kazınan Türk tarihi"
+    },
+    {
+      "pattern": "uygur|maniheizm|yerleşik yaşam",
+      "name": "UYGUR MEDENİYETİ",
+      "kind": "city",
+      "tag": "Yerleşik hayat · tarım · sanat"
+    },
+    {
+      "pattern": "kadeş|hitit|mısır",
+      "name": "KADEŞ ANTLAŞMASI",
+      "kind": "treaty",
+      "tag": "Hititler ↔ Mısırlılar"
+    },
+    {
+      "pattern": "karahanlı|satuk buğra",
+      "name": "KARAHANLILAR",
+      "kind": "crescent",
+      "tag": "Türk-İslam tarihine geçiş"
+    },
+    {
+      "pattern": "kutadgu|divân|divan|atabet|kitap|eser|yazar|medrese",
+      "name": "TÜRK-İSLAM ESERLERİ",
+      "kind": "book",
+      "tag": "Eser · yazar · fikir"
+    },
+    {
+      "pattern": "selçuklu|dandanakan|malazgirt|1040|1071",
+      "name": "SELÇUKLU DÖNÜM NOKTALARI",
+      "kind": "timeline",
+      "tag": "1040 Dandanakan · 1071 Malazgirt"
+    },
+    {
+      "pattern": "rumeli|çimpe|orhan bey",
+      "name": "RUMELİ'YE GEÇİŞ",
+      "kind": "fortress",
+      "tag": "1353 · Çimpe Kalesi"
+    },
+    {
+      "pattern": "fetret|1402|1413|ankara savaşı",
+      "name": "FETRET DEVRİ",
+      "kind": "splitcrown",
+      "tag": "1402–1413 · taht mücadeleleri"
+    },
+    {
+      "pattern": "tımar|sipahi|cebelü|dirlik",
+      "name": "TIMAR SİSTEMİ",
+      "kind": "timar",
+      "tag": "Toprak geliri → sipahi → asker"
+    },
+    {
+      "pattern": "sened-i ittifak|tanzimat|ıslahat|kanun-ı esasi|yenileşme",
+      "name": "YENİLEŞME BELGELERİ",
+      "kind": "documents",
+      "tag": "1808 · 1839 · 1856 · 1876"
+    },
+    {
+      "pattern": "millî mücadele|samsun|amasya|erzurum|sivas|büyük taarruz|lozan",
+      "name": "MİLLÎ MÜCADELE",
+      "kind": "flag",
+      "tag": "Bağımsızlığa giden kronoloji"
+    },
+    {
+      "pattern": "cumhuriyet reform|halifelik|tevhid|harf devrimi|3 mart 1924",
+      "name": "CUMHURİYET REFORMLARI",
+      "kind": "reform",
+      "tag": "Eğitim birliği · laikleşme · yenilik"
+    },
+    {
+      "pattern": "soğuk savaş|nato|truman|marshall|birleşmiş millet",
+      "name": "SOĞUK SAVAŞ VE NATO",
+      "kind": "globe",
+      "tag": "İki kutuplu dünya · ittifaklar"
+    },
+    {
+      "pattern": "sümer|çivi yazısı|mezopotamya|antik mısır|nil nehri",
+      "name": "İLK UYGARLIKLAR",
+      "kind": "temple",
+      "tag": "Nehirler · şehirler · yazı"
+    },
+    {
+      "pattern": "osman bey|osmanlı.*kuruc|ilk düzenli ordu|yaya ve müsellem",
+      "name": "OSMANLI'NIN KURULUŞU",
+      "kind": "crescent",
+      "tag": "Osman Bey · Orhan Bey"
+    },
+    {
+      "pattern": "istanbul.*fetih|1453|fatih",
+      "name": "İSTANBUL'UN FETHİ",
+      "kind": "fortress",
+      "tag": "1453 · surlar ve fetih"
+    },
+    {
+      "pattern": "tbmm|meclis|millî egemenlik|23 nisan",
+      "name": "MİLLÎ EGEMENLİK",
+      "kind": "parliament",
+      "tag": "23 Nisan 1920 · TBMM"
+    },
+    {
+      "pattern": "antlaşma|antlasma|ferman|misakımillî|musul",
+      "name": "BELGELER VE ANTLAŞMALAR",
+      "kind": "treaty",
+      "tag": "Tarihi değiştiren belgeler"
+    }
+  ]
+}
